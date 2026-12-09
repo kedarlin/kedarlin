@@ -41,8 +41,9 @@ class Kedar {
 ### 🚀 What I've been up to
 
 - 📱 **Mobile** – Built 4+ Flutter apps end to end, from the first screen to the store release. 2+ of them are live on both Google Play and the App Store. On the side I'm building SLUNE, my own Android music player.
-- 🧩 **Backend** – Building the NestJS APIs behind those apps, on PostgreSQL.
 - ⚡ **PC Power Usage** – A Windows tool that shows what your PC's electricity really costs. You get live watts and a bill that builds up over your actual billing period. It also tracks how much power each game uses, picking up games from Steam, Epic, GOG and others, and warns you before you go over budget. Fully offline, and the data is kept in plain CSV files.
+- 🌈 **aRGB Sync** – A native Windows app that makes your PC's RGB lighting pulse to the beat of whatever's playing, on any hardware OpenRGB supports.
+- 🧩 **Backend** – Building the NestJS APIs behind those apps, on PostgreSQL.
 - 🔎 **Job Search Agent** – A private job search that runs on your own PC. It pulls postings from LinkedIn, Indeed and Naukri, filters out obvious misfits, and has a small local LLM rank the rest against your resume. Your resume never leaves your machine.
 - 🛡️ **AI security audit (POC)** – Fine-tuning Qwen2.5-Coder with QLoRA to flag vulnerabilities in React, Node, Next.js and Flutter codebases.
 - 🤖 **Now learning** – Native Android with Kotlin, coming at it from the Flutter side.
@@ -58,24 +59,42 @@ class Kedar {
   <tr><td align="right"><b>Also use</b></td><td><img src="https://skillicons.dev/icons?i=py,c,git,docker,postman,vercel" /></td></tr>
 </table>
 </div>
+
 ### 📌 Featured projects
 
 <table>
   <tr>
+  <td width="50%" valign="top">
+      <h4><a href="https://github.com/kedarlin/aRGB-components-sync-pc">🌈 aRGB Sync</a></h4>
+      A native Windows app that syncs your fans, LED strips, RAM and keyboard lighting to music, on any hardware OpenRGB supports. It picks up the bass from whatever's playing, runs quietly from the tray, and can pause vendor RGB apps that fight over the same lights.
+      <br/><br/>
+      <code>C#</code> <code>.NET</code> <code>WPF</code> <code>OpenRGB</code> <code>NAudio</code>
+    </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/kedarlin/pc-power-usage">⚡ PC Power Usage</a></h4>
       A Windows tool that shows what your PC's electricity really costs. It tracks live watts, builds up your bill over the real billing period, measures power use per game, and warns you before you go over budget. Fully offline, with the data kept in plain CSV files.
       <br/><br/>
       <code>PowerShell</code> <code>JavaScript</code> <code>CSS</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/kedarlin/job-search-agent">🔎 Job Search Agent</a></h4>
       A private job search that runs on your own PC. It pulls postings from LinkedIn, Indeed and Naukri, filters out misfits, and has a small local LLM rank the rest against your resume. Your resume never leaves your machine.
       <br/><br/>
       <code>Python</code> <code>Local LLM</code> <code>PowerShell</code>
     </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/kedarlin/reddit-website">🟠 Reddit Clone</a></h4>
+      A Reddit-style community site built with Next.js, with Firebase on the backend and Chakra UI for the interface.
+      <br/><br/>
+      <a href="https://reddit-website.vercel.app">Live demo →</a>
+      <br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Chakra UI</code> <code>Recoil</code>
+    </td>
   </tr>
 </table>
+
 ### 📊 GitHub stats
 
 <p align="center">
@@ -85,10 +104,6 @@ class Kedar {
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kedarlin&hide_border=true&background=1F222E&ring=F85D7F&fire=F85D7F&currStreakLabel=F8D866&sideLabels=E6E6E6&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=9AA0A6&stroke=2F3342" alt="Streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kedarlin&bg_color=1F222E&color=F2D364&line=F85D7F&point=FC9867&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
 <p align="center"><sub>Top languages only counts my public repos. It isn't a measure of skill.</sub></p>
